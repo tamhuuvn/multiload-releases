@@ -24,7 +24,7 @@ Mỗi key dùng cho một máy tại một thời điểm. Cần kết nối Int
 
 ## Cập nhật và lưu dữ liệu
 
-Trong **Cài đặt → Cập nhật và mã nguồn**, chọn **Kiểm tra phiên bản mới**. Bạn cũng có thể kiểm tra cập nhật từ màn hình kích hoạt. Ứng dụng xác minh chữ ký bản cập nhật trước khi chạy bộ cài.
+Chọn **Kiểm tra cập nhật** trên màn hình kích hoạt hoặc trong **Cài đặt**. Với bản 0.5.1, vào **Cài đặt → Cập nhật và mã nguồn → Kiểm tra phiên bản mới**. Ứng dụng xác minh chữ ký bản cập nhật trước khi chạy bộ cài.
 
 Hãy dùng **Cài đặt → Sao lưu và phục hồi** và đóng các hồ sơ trước khi nâng cấp. Bản sao ZIP có thể chứa dữ liệu phiên đăng nhập. Không gửi tệp sao lưu, key hoặc đường dẫn đơn hàng lên GitHub.
 
