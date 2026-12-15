@@ -8,7 +8,7 @@ Quản lý các hồ sơ Google Chrome theo nhóm, mở nhiều hồ sơ cùng l
 
 1. Chuẩn bị Windows 10 hoặc 11 x64, Google Chrome và Microsoft Edge WebView2 Runtime.
 2. Chạy bộ cài, sau đó mở MultiLoad từ trình đơn Start hoặc lối tắt trên màn hình.
-3. Nhập key MultiLoad bắt đầu bằng `TH-` từ đơn hàng Tam Hữu. Chọn **Kích hoạt**.
+3. Nếu chưa có key, chọn [Mua bản quyền tại tamhuu.com](https://tamhuu.com/san-pham/multiload) ngay trên màn hình chào mừng. Nhập key bắt đầu bằng `TH-` từ đơn hàng rồi bấm **Kích hoạt**.
 4. Chọn **Tạo hồ sơ**, nhập tên rồi bấm **Mở**.
 
 ## Bản quyền
